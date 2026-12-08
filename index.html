@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <!-- # Configurações básicas de caracteres e responsividade para celular/PC -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Carlaile Silveira | Desenvolvedor Back-end</title>
+
+  <!-- # Conecta este HTML ao arquivo de estilos style.css -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- # Barra de navegação superior com links internos da página -->
+  <header class="topo">
+    <div class="container nav-conteudo">
+      <a href="#sobre" class="logo">Carlaile.dev</a>
+      <nav class="menu">
+        <a href="#sobre">Sobre</a>
+        <a href="#projetos">Projetos</a>
+        <a href="#contato">Contato</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- # Seção principal de apresentação (foco em Back-end + foto de perfil profissional) -->
+    <section id="sobre" class="hero">
+      <div class="container hero-grid">
+        <!-- # Coluna textual com apresentação e chamadas principais -->
+        <div class="hero-texto">
+          <p class="tag">Foco em Back-end • Java & Python</p>
+          <h1>Carlaile Silveira Vieira Pinto</h1>
+          <p class="descricao">
+            Estudante de Análise e Desenvolvimento de Sistemas em transição para
+            Desenvolvedor Back-end. Trago mais de 10 anos de vivência em logística,
+            processos e sistemas ERP para construir soluções lógicas, organizadas e
+            orientadas a regras de negócio reais.
+          </p>
+          <div class="acoes">
+            <a href="#projetos" class="btn btn-primario">Ver Projetos</a>
+            <a
+              href="https://github.com/Carlaile-Silveira"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-secundario"
+            >
+              GitHub
+            </a>
+          </div>
+        </div>
+
+        <!-- # Coluna da foto de perfil alinhada ao tema escuro do portfólio -->
+        <div class="hero-foto-box">
+          <img
+            src="foto portifolio.jpg"
+            alt="Retrato profissional de Carlaile Silveira Vieira Pinto"
+            class="foto-perfil"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- # Seção de projetos organizada por pasta mãe / linguagem -->
+    <section id="projetos" class="secao">
+      <div class="container">
+        <h2>Projetos</h2>
+        <p class="subtitulo" style="font-size: 0.85rem; letter-spacing: 0.04em;">
+          selecione a linguagem
+        </p>
+
+        <div class="grid-projetos">
+          <!-- # Pasta Mãe 1: Java -->
+          <article class="card">
+            <h3>Java</h3>
+            <p>
+              Aplicações back-end, lógica de programação, orientação a objetos e
+              regras de negócio voltadas a rotinas operacionais e sistemas.
+            </p>
+            <span class="stack">Pasta: Java • 6 Projetos</span>
+            <a href="projetos/java.html" class="link-card">
+              Explorar projetos Java →
+            </a>
+          </article>
+
+          <!-- # Pasta Mãe 2: Python -->
+          <article class="card">
+            <h3>Python</h3>
+            <p>
+              Soluções back-end, processamento de dados, validações e serviços
+              focados em pedidos, estoque e integração.
+            </p>
+            <span class="stack">Pasta: Python • 6 Projetos</span>
+            <a href="projetos/python.html" class="link-card">
+              Explorar projetos Python →
+            </a>
+          </article>
+
+          <!-- # Pasta Mãe 3: Automacao-Python -->
+          <article class="card">
+            <h3>Automacao-Python</h3>
+            <p>
+              Scripts práticos para eliminar tarefas manuais repetitivas, reduzir
+              erros operacionais e ganhar produtividade no dia a dia.
+            </p>
+            <span class="stack">Pasta: Automacao-Python • 6 Projetos</span>
+            <a href="projetos/automacao-python.html" class="link-card">
+              Explorar automações →
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- # Seção de contato com botões de ícone para E-mail, WhatsApp e LinkedIn -->
+    <section id="contato" class="secao contato-box">
+      <div class="container">
+        <h2>Contato</h2>
+        <p class="subtitulo">
+          Aberto a oportunidades de estágio ou posição Júnior em Back-end.
+        </p>
+
+        <div class="contatos-acoes">
+          <!-- # Botão ícone de E-mail -->
+          <a
+            href="mailto:carlaile.mcs@outlook.com"
+            class="icone-btn icone-email"
+            aria-label="Enviar e-mail para carlaile.mcs@outlook.com"
+            title="E-mail: carlaile.mcs@outlook.com"
+          >
+            <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+              <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+            </svg>
+          </a>
+
+          <!-- # Botão ícone de WhatsApp -->
+          <a
+            href="https://wa.me/5521969774539"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="icone-btn icone-whatsapp"
+            aria-label="Chamar no WhatsApp"
+            title="WhatsApp: (21) 96977-4539"
+          >
+            <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+            </svg>
+          </a>
+
+          <!-- # Botão ícone de LinkedIn -->
+          <a
+            href="https://www.linkedin.com/in/carlaile-silveira/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="icone-btn icone-linkedin"
+            aria-label="Abrir perfil no LinkedIn"
+            title="LinkedIn"
+          >
+            <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+              <rect x="2" y="9" width="4" height="12"></rect>
+              <circle cx="4" cy="4" r="2"></circle>
+            </svg>
+          </a>
+
+          <!-- # Botão auxiliar para copiar o e-mail com feedback visual via script.js -->
+          <button type="button" id="btn-copiar-email" class="btn-copiar">
+            Copiar e-mail
+          </button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- # Rodapé atualizado dinamicamente pelo script.js -->
+  <footer class="rodape">
+    <div class="container">
+      <p id="texto-rodape">Carlaile Silveira Vieira Pinto</p>
+    </div>
+  </footer>
+
+  <!-- # Carrega o JavaScript no final para garantir que os elementos HTML já existam -->
+  <script src="script.js"></script>
+</body>
+</html>

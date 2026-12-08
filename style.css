@@ -1,0 +1,332 @@
+/* # Variáveis de cores e medidas para manter a paleta consistente em todo o site */
+:root {
+  --fundo: #0f172a;
+  --fundo-card: #1e293b;
+  --fundo-secao-alt: #131c31;
+  --texto: #f1f5f9;
+  --texto-secundario: #94a3b8;
+  --destaque: #38bdf8;
+  --borda: #334155;
+  --badge-fundo: rgba(56, 189, 248, 0.14);
+}
+
+/* # Reset básico e rolagem suave ao clicar nos links do menu (* seleciona todos os elementos) */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--fundo);
+  color: var(--texto);
+  line-height: 1.6;
+}
+
+/* # Container centralizado para limitar a largura máxima do conteúdo */
+.container {
+  width: 90%;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+/* # Barra de navegação fixa no topo */
+.topo {
+  background-color: rgba(15, 23, 42, 0.92);
+  border-bottom: 1px solid var(--borda);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.nav-conteudo {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 0;
+}
+
+.logo {
+  color: var(--destaque);
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 1.2rem;
+}
+
+.menu {
+  display: flex;
+  gap: 20px;
+}
+
+.menu a {
+  color: var(--texto);
+  text-decoration: none;
+  font-size: 0.95rem;
+}
+
+.menu a:hover {
+  color: var(--destaque);
+}
+
+/* # Secção inicial (hero) de apresentação */
+.hero {
+  padding: 72px 0 56px;
+}
+
+/* # Layout em duas colunas no desktop: apresentação à esquerda e retrato à direita */
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1.45fr 0.75fr;
+  align-items: center;
+  gap: 36px;
+}
+
+.hero-texto {
+  min-width: 0;
+}
+
+.tag {
+  display: inline-block;
+  color: var(--destaque);
+  background-color: var(--badge-fundo);
+  padding: 4px 12px;
+  border-radius: 999px;
+  font-size: 0.85rem;
+  margin-bottom: 16px;
+}
+
+.hero h1 {
+  font-size: 2.2rem;
+  margin-bottom: 14px;
+}
+
+.descricao {
+  max-width: 720px;
+  color: var(--texto-secundario);
+  font-size: 1.05rem;
+  margin-bottom: 24px;
+}
+
+/* # Moldura da foto integrada ao fundo escuro e à cor de destaque */
+.hero-foto-box {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.foto-perfil {
+  width: 190px;
+  height: 190px;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: center top;
+  border: 2px solid rgba(56, 189, 248, 0.55);
+  box-shadow:
+    0 0 0 6px rgba(30, 41, 59, 0.65),
+    0 14px 32px rgba(2, 6, 23, 0.65);
+  filter: contrast(1.03) brightness(0.97);
+}
+
+/* # Botões principais de ação */
+.acoes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 10px 18px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 0.95rem;
+}
+
+.btn-primario {
+  background-color: var(--destaque);
+  color: #0f172a;
+}
+
+.btn-secundario {
+  border: 1px solid var(--borda);
+  color: var(--texto);
+}
+
+/* # Secções gerais e grelha de cartões de projetos */
+.secao {
+  padding: 56px 0;
+}
+
+.secao h2 {
+  font-size: 1.7rem;
+  margin-bottom: 8px;
+}
+
+.subtitulo {
+  color: var(--texto-secundario);
+  margin-bottom: 28px;
+}
+
+.grid-projetos {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background-color: var(--fundo-card);
+  border: 1px solid var(--borda);
+  border-radius: 8px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+/* # Cabeçalho do cartão com título e selo de estado do projeto */
+.card-topo {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.card h3 {
+  font-size: 1.15rem;
+}
+
+.status-dev {
+  font-size: 0.75rem;
+  color: var(--destaque);
+  background-color: var(--badge-fundo);
+  padding: 2px 8px;
+  border-radius: 4px;
+  white-space: nowrap;
+}
+
+.card p {
+  color: var(--texto-secundario);
+  font-size: 0.95rem;
+}
+
+.stack {
+  font-size: 0.85rem;
+  color: var(--destaque);
+  font-weight: bold;
+}
+
+.link-card {
+  color: var(--texto);
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 0.9rem;
+}
+
+.link-card:hover {
+  color: var(--destaque);
+}
+
+/* # Secção de contato com ícones e rodapé */
+.contato-box {
+  background-color: var(--fundo-secao-alt);
+  border-top: 1px solid var(--borda);
+  border-bottom: 1px solid var(--borda);
+}
+
+.contatos-acoes {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 14px;
+}
+
+/* # Botões circulares/quadrados de ícone para E-mail, WhatsApp e LinkedIn */
+.icone-btn {
+  width: 44px;
+  height: 44px;
+  border-radius: 10px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--fundo-card);
+  border: 1px solid var(--borda);
+  color: var(--texto);
+  text-decoration: none;
+  transition: transform 0.15s ease, border-color 0.15s ease, color 0.15s ease, background-color 0.15s ease;
+}
+
+.icone-btn:hover {
+  transform: translateY(-2px);
+}
+
+.icone-email:hover {
+  border-color: var(--destaque);
+  color: var(--destaque);
+  background-color: rgba(56, 189, 248, 0.12);
+}
+
+.icone-whatsapp:hover {
+  border-color: #22c55e;
+  color: #4ade80;
+  background-color: rgba(34, 197, 94, 0.12);
+}
+
+.icone-linkedin:hover {
+  border-color: #0a66c2;
+  color: #60a5fa;
+  background-color: rgba(10, 102, 194, 0.14);
+}
+
+/* # Estilo do botão de copiar e-mail acionado pelo script.js */
+.btn-copiar {
+  background-color: var(--badge-fundo);
+  color: var(--destaque);
+  border: 1px solid var(--borda);
+  border-radius: 8px;
+  padding: 10px 14px;
+  font-size: 0.85rem;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.btn-copiar:hover {
+  border-color: var(--destaque);
+}
+
+.rodape {
+  padding: 24px 0;
+  text-align: center;
+  color: var(--texto-secundario);
+  font-size: 0.9rem;
+}
+
+/* # Adaptação da grade de projetos em telas intermediárias e celulares */
+@media (max-width: 860px) {
+  .grid-projetos {
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  }
+}
+
+/* # Em telas menores, a foto sobe para cima antes do texto */
+@media (max-width: 768px) {
+  .hero-grid {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .hero-foto-box {
+    order: -1;
+  }
+
+  .foto-perfil {
+    width: 150px;
+    height: 150px;
+  }
+}
